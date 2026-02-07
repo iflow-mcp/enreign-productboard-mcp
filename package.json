@@ -1,9 +1,12 @@
 {
-  "name": "productboard-mcp",
+  "name": "@iflow-mcp/enreign-productboard-mcp",
   "version": "1.0.0",
   "description": "MCP server for Productboard API integration",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "iflow-mcp_enreign-productboard-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc && node scripts/fix-imports.js",
     "dev": "tsx --watch src/index.ts",
